@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "admin",
+    "displayName": "管理员",
+    "permissions": [
+      "*"
+    ],
+    "description": "系统管理员"
+  },
+  {
+    "id": 2,
+    "name": "project_manager",
+    "displayName": "项目经理",
+    "permissions": [
+      "project:read",
+      "project:write",
+      "task:read",
+      "task:write"
+    ],
+    "description": "项目经理"
+  },
+  {
+    "id": 3,
+    "name": "dev_manager",
+    "displayName": "开发经理",
+    "permissions": [
+      "project:read",
+      "task:read",
+      "task:write"
+    ],
+    "description": "开发经理"
+  },
+  {
+    "id": 4,
+    "name": "developer",
+    "displayName": "开发人员",
+    "permissions": [
+      "task:read",
+      "task:write"
+    ],
+    "description": "开发人员"
+  },
+  {
+    "id": 5,
+    "name": "pl",
+    "displayName": "项目负责人",
+    "permissions": [
+      "task:read",
+      "task:write"
+    ],
+    "description": "项目负责人"
+  }
+]

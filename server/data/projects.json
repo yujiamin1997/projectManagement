@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "name": "VDP开赛河项目",
+    "description": "华橙第一代可视对讲套装",
+    "startDate": "2025-08-01",
+    "endDate": "2026-01-01",
+    "status": "ACTIVE",
+    "priority": "HIGH",
+    "createdBy": 1,
+    "pmId": 4,
+    "plId": 5,
+    "teamMembers": [
+      4,
+      5,
+      8,
+      9,
+      10,
+      11
+    ],
+    "taskCount": 5,
+    "completedTasks": 2,
+    "totalProgress": 88,
+    "branches": [
+      {
+        "id": 1,
+        "name": "release-20250828-vdp",
+        "gitUrl": "https://hcyfgit.imou.com/IMOU/ProductRD/PublicApp/LCAPP-ImouLite.git",
+        "branch": "main",
+        "buildCommand": "make platform=arm-linux-gnueabihf-ssd201 clean; make platform=arm-linux-gnueabihf-ssd201 OSTYPE=linux ENABLE_PTZ_GBL=0 OPEN_STREAM=1 LONG_POWER=1 HAVE_INTELLIGENT=0 BLUETOOTH=1 ENABLE_OTP=1 AEDA_ENABLE_DEBUGLOG=1 USE_SRC_DEV_PART=IPC USE_INFRA_SONIA_PAL=1 HuachengIPC_Key=1 ENABLE_PTZ_EX=1 IOT=1 USE_MBEDTLS=1 CALL=1 LONG_POWER=1 IOT_DOWNLOADER=1 SUPPORT_LVGL=1 SUPPORT_VDP_CALLMGR=1 SUPPORT_MEM_MERGE=1 EXTRA_COMPILE_FLAGS=-DSUPPORT_REMOTELINK,-DIOMU_VIDEOCHNS=1,-DAEDA_DISABLE_LOG_DEBUG,-DAEDA_DISABLE_LOG_TRACE,-DAEDA_DISABLE_LOG_EXTRA,-DIMOU_CAMERA,-DDISABLE_BROADCAST,-DIPC_CUSTOMALARMRING,-DWIFI_SSV6358 DISABLE_MODULES=RTMP,PUSHPROVIDER,SMTP,MAIL,GB28181,FTP,MONITOR,GENETEC,DDNS,NETSYSLOG,LOGCOLLECT,KIBANA,HUMAN_INPUT,WEB,LOGAPP,PRINTTASK,SLEEP_CTL,CLOUDUP,PIR_ALARM,P2P,P2PWrapper,Lighting USE_OWN_MODULES=TimedCruiseApp,RemoteAlarmLink NO_MODULES=DebugApp,HumanInput,AutoTest,Lighting USE_CUSTOM_MODULES=MediaApp -j32;",
+        "description": "室内机Loader分支"
+      },
+      {
+        "id": 2,
+        "name": "release-20250912-IndoorGui",
+        "gitUrl": "https://hcyfgit.imou.com/IMOU/ProductRD/PublicApp/LCLVGL-ImouLite.git",
+        "branch": "develop",
+        "buildCommand": "make platform=arm-linux-gnueabihf-ssd201 clean; make platform=arm-linux-gnueabihf-ssd201 SCREENSIZE=SCR_1024_600 SCREENTOUCH=1 -j20",
+        "description": "室内机UI分支"
+      },
+      {
+        "id": 3,
+        "name": "develop-10-17-video",
+        "gitUrl": "https://hcyfgit.imou.com/IMOU/Projects/LC-Lumin.git",
+        "buildCommand": "无",
+        "description": "室内机打包环境"
+      },
+      {
+        "id": 4,
+        "name": "release-20250925-VDP",
+        "gitUrl": "https://hcyfgit.imou.com/IMOU/Projects/LC-MaxwellProject.git",
+        "buildCommand": "无",
+        "description": "门口机打包环境"
+      }
+    ],
+    "weciLinks": [
+      {
+        "id": 1,
+        "name": "主CI流水线",
+        "url": "https://weci.huacheng.com/pipeline/vdp-kaihe/main",
+        "description": "主分支CI/CD流水线"
+      },
+      {
+        "id": 2,
+        "name": "开发环境CI",
+        "url": "https://weci.huacheng.com/pipeline/vdp-kaihe/develop",
+        "description": "开发环境CI流水线"
+      }
+    ],
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-24T03:39:24.742Z"
+  }
+]

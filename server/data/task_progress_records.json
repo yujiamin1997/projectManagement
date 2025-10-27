@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "taskId": 3,
+    "userId": 1,
+    "oldProgress": 80,
+    "newProgress": 90,
+    "description": "完成通信模块开发",
+    "createdAt": "2025-10-23T12:29:52.290Z"
+  },
+  {
+    "id": 2,
+    "taskId": 4,
+    "userId": 1,
+    "oldProgress": 80,
+    "newProgress": 100,
+    "description": "已完成lansdk适配",
+    "createdAt": "2025-10-24T02:55:04.428Z"
+  }
+]

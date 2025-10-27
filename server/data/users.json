@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@example.com",
+    "fullName": "管理员",
+    "password": "admin123",
+    "roles": [
+      "admin"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.845Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 2,
+    "username": "manager",
+    "email": "manager@example.com",
+    "fullName": "项目经理",
+    "password": "manager123",
+    "roles": [
+      "project_manager"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 3,
+    "username": "developer",
+    "email": "developer@example.com",
+    "fullName": "开发人员",
+    "password": "dev123",
+    "roles": [
+      "developer"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 4,
+    "username": "liuchangjiang",
+    "email": "liuchangjiang@example.com",
+    "fullName": "刘长江",
+    "password": "liuchangjiang123",
+    "roles": [
+      "project_manager"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 5,
+    "username": "zhuzhiwen",
+    "email": "zhuzhiwen@example.com",
+    "fullName": "祝智文",
+    "password": "zhuzhiwen123",
+    "roles": [
+      "pl"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 6,
+    "username": "heqilong",
+    "email": "heqilong@example.com",
+    "fullName": "何启龙",
+    "password": "heqilong123",
+    "roles": [
+      "project_manager"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 7,
+    "username": "lifuqiang",
+    "email": "lifuqiang@example.com",
+    "fullName": "李付强",
+    "password": "lifuqiang123",
+    "roles": [
+      "pl"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 8,
+    "username": "yujiamin",
+    "email": "yujiamin@example.com",
+    "fullName": "于嘉民",
+    "password": "yujiamin123",
+    "roles": [
+      "developer"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 9,
+    "username": "xuyonghao",
+    "email": "xuyonghao@example.com",
+    "fullName": "徐永浩",
+    "password": "xuyonghao123",
+    "roles": [
+      "developer"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 10,
+    "username": "yewenbing",
+    "email": "yewenbing@example.com",
+    "fullName": "叶文兵",
+    "password": "yewenbing123",
+    "roles": [
+      "developer"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  },
+  {
+    "id": 11,
+    "username": "luojian",
+    "email": "luojian@example.com",
+    "fullName": "罗建",
+    "password": "luojian123",
+    "roles": [
+      "developer"
+    ],
+    "isActive": true,
+    "createdAt": "2025-10-17T02:54:21.846Z",
+    "updatedAt": "2025-10-17T02:54:21.846Z"
+  }
+]
